@@ -4,6 +4,8 @@ Practical library for some common algorithms over $\mathbb{F}_{2^8}$.
 
 ## Lin-Chung-Han variant of Reed-Solomon codes
 
+**UPD**. [catid/cheetah](https://github.com/catid/cheetah) *is most likely the fastest library on RS codes for erasure channel*.
+
 The [Lin-Chung-Han (LCH) transform](https://arxiv.org/abs/1404.3458) is an
 additive FFT-like transform over fields $\mathbb{F}_{2^m}$. For an $RS(n, k)$
 code, it enables practical encoding and erasure decoding in
