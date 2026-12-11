@@ -29,7 +29,16 @@ Performance comparison of $RS(256, k)$ implementations:
 
 ### Reed-Solomon product codes
 
-We provide a special decoder for Reed-Solomon product codes over, error correction decoder for LCH aprroach is an implementation of a $\mathcal{O}((n-k)^2)$ variant of the modular approach by [Tang and Han](https://arxiv.org/pdf/2207.11079). See [Product code sampling experiments](manuals/rs-product-test.md) for details.
+Our paper,
+[Anchored Iterative Decoding of Reed-Solomon Product Codes for High-Rate Magnetic Tape Storage](https://arxiv.org/abs/2611.09366)
+(Alexander Chvanov and Nikolay Malkovsky, 2026), uses the decoder implemented
+in this repository for $RS(256,224)\times RS(175,173)$. The decoder uses anchor
+decoding and binary image analysis to address miscorrections and stall patterns.
+
+The LCH component decoder uses a $\mathcal{O}((n-k)^2)$ variant of the modular
+approach by [Tang and Han](https://arxiv.org/pdf/2207.11079).
+See [Product code sampling experiments](manuals/rs-product-test.md) for build and
+run instructions.
 
 ## Build
 
